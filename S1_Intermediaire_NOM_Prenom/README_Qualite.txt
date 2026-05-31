@@ -1,8 +1,4 @@
-============================================================
-  README_Qualite.txt
-  Atelier n°1 — Cours Développement Web Niveau Intermédiaire
-  Nom Prénom | Date : 2026
-============================================================
+
 
 ------------------------------------------------------------
 1. CHOIX CSS GRID / FLEX (Volet A)
@@ -119,6 +115,3 @@ Network (Volet B v1/v2) :
   - js/index.js  : ~2 KB
   Total : <10 KB, zéro ressource externe.
 
-============================================================
-  Fin du document README_Qualite.txt
-============================================================
