@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LocalStorage — Thèmes + Paragraphe v2</title>
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<!-- onload déclenche l'initialisation dès le chargement de la page -->
+<body id="maPage" onload="initialiser()">
+
+  <main class="container">
+    <h1>LocalStorage — v2</h1>
+    <p class="intro">Thème <strong>et</strong> paragraphe personnalisé mémorisés via <code>localStorage</code>.</p>
+
+    <!-- Sélection du thème -->
+    <section class="section">
+      <h2>Choisir un thème</h2>
+      <div class="btn-group" role="group" aria-label="Choix du thème">
+        <button onclick="appliquerTheme('jour')">☀️ Jour</button>
+        <button onclick="appliquerTheme('nuit')">🌙 Nuit</button>
+        <button onclick="appliquerTheme('bleu')">🌊 Bleu</button>
+        <button onclick="appliquerTheme('vert')">🌿 Vert</button>
+        <button onclick="appliquerTheme('contraste')">⚡ Contraste</button>
+      </div>
+    </section>
+
+    <!-- Saisie et sauvegarde du paragraphe -->
+    <section class="section">
+      <h2>Mémoriser un paragraphe</h2>
+      <div class="input-row">
+        <input
+          id="txtParag"
+          type="text"
+          placeholder="Saisissez votre paragraphe personnalisé..."
+          aria-label="Paragraphe à mémoriser"
+        >
+        <button onclick="enregistrerParagraphe()">💾 Enregistrer</button>
+      </div>
+    </section>
+
+    <!-- Affichage du paragraphe -->
+    <p id="p1" class="texte-demo">
+      Ceci est un exemple d'utilisation de l'API Local Storage de HTML5.
+    </p>
+
+    <!-- Infos état localStorage -->
+    <div class="storage-info">
+      <span>Thème : <strong id="themeActif">—</strong></span>
+      <span>Paragraphe : <em id="paragActif">par défaut</em></span>
+      <button class="btn-reset" onclick="reinitialiser()">🗑 Réinitialiser</button>
+    </div>
+  </main>
+
+  <script src="js/index.js"></script>
+</body>
+</html>

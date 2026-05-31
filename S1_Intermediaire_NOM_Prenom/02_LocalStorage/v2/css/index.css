@@ -1,0 +1,168 @@
+
+
+/*  Base  */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  transition: background 0.3s, color 0.3s;
+}
+
+.container {
+  max-width: 660px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+h1 { font-size: 1.8rem; margin-bottom: 10px; }
+h2 { font-size: 1rem; margin-bottom: 12px; opacity: 0.75; font-weight: 600; }
+
+.intro {
+  margin-bottom: 28px;
+  font-size: 0.95rem;
+  opacity: 0.8;
+}
+
+code {
+  font-family: monospace;
+  font-size: 0.9em;
+  padding: 2px 5px;
+  border-radius: 4px;
+  background: rgba(0,0,0,0.1);
+}
+
+/*  Sections  */
+.section {
+  margin-bottom: 28px;
+  padding: 18px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/*  Boutons thèmes  */
+.btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+button {
+  padding: 9px 16px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  font-size: 0.87rem;
+  font-weight: 600;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+button:hover  { opacity: 0.85; transform: translateY(-1px); }
+button:active { transform: translateY(0); }
+
+/*  Champ paragraphe  */
+.input-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+input[type="text"] {
+  flex: 1;
+  min-width: 200px;
+  padding: 10px 14px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-family: inherit;
+  outline: none;
+}
+
+input[type="text"]:focus {
+  border-color: currentColor;
+  opacity: 1;
+}
+
+/*  Texte démo  */
+.texte-demo {
+  font-size: 1rem;
+  line-height: 1.6;
+  padding: 18px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  min-height: 60px;
+  transition: background 0.3s;
+}
+
+/*  Barre d'info  */
+.storage-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+  font-size: 0.82rem;
+  opacity: 0.7;
+}
+
+.btn-reset {
+  padding: 5px 12px;
+  font-size: 0.78rem;
+  border-radius: 6px;
+  border: 1px solid currentColor;
+  background: transparent;
+  cursor: pointer;
+  opacity: 0.65;
+}
+
+.btn-reset:hover { opacity: 1; transform: none; }
+
+/* 
+   THÈME : JOUR
+    */
+.jour { background: #f0f0f0; color: #111111; }
+.jour button       { background: #ffffff; border-color: #cccccc; color: #333333; }
+.jour .section     { background: #ffffff; border-color: #dddddd; }
+.jour input        { background: #f8f8f8; border-color: #cccccc; color: #111; }
+.jour .texte-demo  { background: #ffffff; border-color: #dddddd; }
+
+/* 
+   THÈME : NUIT
+    */
+.nuit { background: #111111; color: #eeeeee; }
+.nuit button       { background: #222222; border-color: #444444; color: #eeeeee; }
+.nuit .section     { background: #1a1a1a; border-color: #333333; }
+.nuit input        { background: #222222; border-color: #444444; color: #eee; }
+.nuit .texte-demo  { background: #1a1a1a; border-color: #333333; }
+.nuit code         { background: rgba(255,255,255,0.1); }
+
+/* 
+   THÈME : BLEU
+    */
+.bleu { background: #0a2a4a; color: #cce8ff; }
+.bleu button       { background: #1a4a7a; border-color: #2a6aaa; color: #cce8ff; }
+.bleu .section     { background: #0f3560; border-color: rgba(100,180,255,0.2); }
+.bleu input        { background: #0d2e56; border-color: #2a5f99; color: #cce8ff; }
+.bleu .texte-demo  { background: #0f3560; border-color: rgba(100,180,255,0.2); }
+.bleu code         { background: rgba(0,100,200,0.3); }
+
+/* 
+   THÈME : VERT
+    */
+.vert { background: #0d2b1a; color: #ccf0d8; }
+.vert button       { background: #1a4d2e; border-color: #2e7d4f; color: #ccf0d8; }
+.vert .section     { background: #163d25; border-color: rgba(80,200,120,0.2); }
+.vert input        { background: #0f3520; border-color: #2a6a42; color: #ccf0d8; }
+.vert .texte-demo  { background: #163d25; border-color: rgba(80,200,120,0.2); }
+.vert code         { background: rgba(0,100,50,0.3); }
+
+/* 
+   THÈME : CONTRASTE ÉLEVÉ
+    */
+.contraste { background: #000000; color: #ffff00; }
+.contraste button       { background: #000; border-color: #ffff00; color: #ffff00; }
+.contraste .section     { background: #111100; border-color: #ffff00; }
+.contraste input        { background: #000; border-color: #ffff00; color: #ffff00; }
+.contraste .texte-demo  { background: #111100; border-color: #ffff00; }
+.contraste code         { background: #333300; }
+.contraste h1           { text-decoration: underline; }

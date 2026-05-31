@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Volet A — Grid/Flex Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">◆</span>
+      <span class="brand__name">Mon Interface</span>
+    </div>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#overview">Aperçu</a>
+      <a href="#cards">Cartes</a>
+      <a href="#stats">Statistiques</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ===== LAYOUT PRINCIPAL (Grid) ===== -->
+  <div class="layout" id="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar" aria-label="Menu secondaire">
+      <h2 class="sidebar__title">Menu</h2>
+      <ul class="sidebar__list">
+        <li><a href="#overview" class="sidebar__link active">
+          <span class="sidebar__icon" aria-hidden="true">⊞</span> Tableau de bord
+        </a></li>
+        <li><a href="#cards" class="sidebar__link">
+          <span class="sidebar__icon" aria-hidden="true">▦</span> Éléments
+        </a></li>
+        <li><a href="#stats" class="sidebar__link">
+          <span class="sidebar__icon" aria-hidden="true">◈</span> Rapports
+        </a></li>
+        <li><a href="#contact" class="sidebar__link">
+          <span class="sidebar__icon" aria-hidden="true">◉</span> Contact
+        </a></li>
+      </ul>
+      <div class="sidebar__badge">
+        <span class="badge__dot" aria-hidden="true"></span>
+        <span>Système actif</span>
+      </div>
+    </aside>
+
+    <!-- CONTENU PRINCIPAL -->
+    <main class="main">
+
+      <!-- Section Aperçu -->
+      <section id="overview" class="panel panel--hero">
+        <div class="hero__text">
+          <span class="hero__tag">Niveau Intermédiaire · Atelier n°1</span>
+          <h1>Interface moderne<br><em>Grid + Flex</em></h1>
+          <p>Objectif : layout responsive, clair et performant. Combinaison de CSS Grid pour la structure globale et Flexbox pour les composants internes.</p>
+        </div>
+        <div class="hero__badges" aria-hidden="true">
+          <div class="tech-badge">CSS Grid</div>
+          <div class="tech-badge">Flexbox</div>
+          <div class="tech-badge">Responsive</div>
+          <div class="tech-badge">Performance</div>
+        </div>
+      </section>
+
+      <!-- Section Cartes -->
+      <section id="cards" class="panel">
+        <h2 class="panel__title">Cartes <span class="panel__count">6</span></h2>
+        <div class="cards">
+          <article class="card featured">
+            <div class="card__header">
+              <span class="card__tag">Mise en avant</span>
+              <span class="card__icon" aria-hidden="true">★</span>
+            </div>
+            <h3>Carte principale</h3>
+            <p>Cette carte occupe deux colonnes sur les écrans larges grâce à <code>grid-column: span 2</code>. Elle illustre le placement avancé en CSS Grid.</p>
+            <button class="btn btn--primary">Voir le détail</button>
+          </article>
+          <article class="card">
+            <div class="card__header">
+              <span class="card__tag card__tag--blue">Design</span>
+            </div>
+            <h3>Carte 1</h3>
+            <p>Exemple de carte standard avec transition au survol.</p>
+          </article>
+          <article class="card">
+            <div class="card__header">
+              <span class="card__tag card__tag--green">Code</span>
+            </div>
+            <h3>Carte 2</h3>
+            <p>Utilisation de <code>auto-fit</code> et <code>minmax()</code> pour la grille.</p>
+          </article>
+          <article class="card">
+            <div class="card__header">
+              <span class="card__tag card__tag--orange">CSS</span>
+            </div>
+            <h3>Carte 3</h3>
+            <p>Deux breakpoints : 900 px et 600 px.</p>
+          </article>
+          <article class="card">
+            <div class="card__header">
+              <span class="card__tag card__tag--purple">UX</span>
+            </div>
+            <h3>Carte 4</h3>
+            <p>Micro-interactions légères avec <code>prefers-reduced-motion</code>.</p>
+          </article>
+          <article class="card">
+            <div class="card__header">
+              <span class="card__tag">Perf</span>
+            </div>
+            <h3>Carte 5</h3>
+            <p>Zéro librairie externe — CSS pur, sans dépendance.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section Statistiques -->
+      <section id="stats" class="panel">
+        <h2 class="panel__title">Statistiques</h2>
+        <div class="stats">
+          <div class="stat">
+            <span class="stat__n" data-target="24">0</span>
+            <span class="stat__l">Tâches</span>
+            <div class="stat__bar"><div class="stat__fill" style="width:80%"></div></div>
+          </div>
+          <div class="stat">
+            <span class="stat__n" data-target="8">0</span>
+            <span class="stat__l">Projets</span>
+            <div class="stat__bar"><div class="stat__fill" style="width:53%"></div></div>
+          </div>
+          <div class="stat">
+            <span class="stat__n" data-target="96" data-suffix="%">0</span>
+            <span class="stat__l">Score</span>
+            <div class="stat__bar"><div class="stat__fill" style="width:96%"></div></div>
+          </div>
+          <div class="stat">
+            <span class="stat__n" data-target="142">0</span>
+            <span class="stat__l">Commits</span>
+            <div class="stat__bar"><div class="stat__fill" style="width:70%"></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Contact -->
+      <section id="contact" class="panel">
+        <h2 class="panel__title">Contact</h2>
+        <p>Section d'exemple pour tester la navigation par ancres. L'accessibilité est assurée par des attributs <code>aria-label</code> et un focus visible sur tous les liens et boutons interactifs.</p>
+        <button class="btn btn--outline">Envoyer un message</button>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <small>© 2026 — Volet A Grid/Flex · Cours Développement Web Intermédiaire par Cédric Honorat OLOUKOU</small>
+  </footer>
+
+  <script>
+    // Toggle sidebar mobile
+    function toggleMenu() {
+      const sidebar = document.getElementById('sidebar');
+      const btn = document.getElementById('hamburger');
+      const open = sidebar.classList.toggle('sidebar--open');
+      btn.setAttribute('aria-expanded', open);
+    }
+
+    // Compteur animé pour les statistiques
+    document.querySelectorAll('.stat__n[data-target]').forEach(el => {
+      const target = +el.dataset.target;
+      const suffix = el.dataset.suffix || '';
+      const duration = 1200;
+      const step = target / (duration / 16);
+      let current = 0;
+      const query = window.matchMedia('(prefers-reduced-motion: reduce)');
+      if (query.matches) { el.textContent = target + suffix; return; }
+      const timer = setInterval(() => {
+        current = Math.min(current + step, target);
+        el.textContent = Math.floor(current) + suffix;
+        if (current >= target) clearInterval(timer);
+      }, 16);
+    });
+  </script>
+
+</body>
+</html>
